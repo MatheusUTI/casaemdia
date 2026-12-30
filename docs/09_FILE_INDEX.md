@@ -137,3 +137,7 @@ Criar documentação por feature apenas quando a funcionalidade ficar grande o s
 *   Veja o detalhe das metas funcionais do produto em [01_PRODUCT_SPEC.md](01_PRODUCT_SPEC.md).
 *   Consulte os logs de decisões de arquitetura em [06_DECISIONS_LOG.md](06_DECISIONS_LOG.md).
 *   Consulte a estratégia de testes oficial detalhada em [11_TEST_STRATEGY.md](11_TEST_STRATEGY.md).
+
+## Ferramentas de desenvolvimento assistido por IA (piloto)
+
+- [AI_TOOLING.md](AI_TOOLING.md) — procedimento opcional Graphify/RTK/Ponytail; `AGENTS.md` registra o uso; `.graphifyignore` e `.graphifyrc` configuram índice local e orçamento. Não altera arquitetura ou tarefas pendentes.

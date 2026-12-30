@@ -19,3 +19,7 @@ Resumo ágil atualizado para continuidade imediata do desenvolvimento sob o para
 *   Consulte detalhes das regras e o formato de resposta obrigatório em [docs/00_PROJECT_RULES.md](00_PROJECT_RULES.md).
 *   Veja logs completos de decisões arquiteturais com IDs em [06_DECISIONS_LOG.md](06_DECISIONS_LOG.md).
 *   Consulte a estratégia de testes oficial unificada em [docs/11_TEST_STRATEGY.md](11_TEST_STRATEGY.md).
+
+## 30/12/2026 — piloto de eficiência de IA
+
+Instruções locais e configuração Graphify preparadas; RTK explícito e princípios Ponytail sem hooks. Consulte [AI_TOOLING.md](AI_TOOLING.md). Instalação, geração de grafo e benchmark ainda não executados. Nenhuma alteração de produto; próxima tarefa funcional e seus gates permanecem os mesmos.
